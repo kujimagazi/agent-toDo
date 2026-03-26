@@ -4,7 +4,7 @@ aiofiles==24.1.0
     # via livekit
 aiohappyeyeballs==2.5.0
     # via aiohttp
-aiohttp==3.11.13
+aiohttp==3.13.3
     # via
     #   livekit-agents
     #   livekit-api
@@ -39,7 +39,7 @@ coloredlogs==15.0.1
     # via onnxruntime
 distro==1.9.0
     # via openai
-filelock==3.17.0
+filelock==3.20.3
     # via
     #   huggingface-hub
     #   transformers
@@ -51,7 +51,7 @@ frozenlist==1.5.0
     #   aiosignal
 fsspec==2025.3.0
     # via huggingface-hub
-h11==0.14.0
+h11==0.16.0
     # via httpcore
 httpcore==1.0.7
     # via httpx
@@ -128,13 +128,13 @@ packaging==24.2
     #   huggingface-hub
     #   onnxruntime
     #   transformers
-pillow==11.1.0
+pillow==12.1.1
     # via livekit-agents
 propcache==0.3.0
     # via
     #   aiohttp
     #   yarl
-protobuf==6.30.0
+protobuf==6.33.5
     # via
     #   livekit
     #   livekit-agents
@@ -164,7 +164,7 @@ pyyaml==6.0.2
     #   transformers
 regex==2024.11.6
     # via transformers
-requests==2.32.3
+requests==2.33.0
     # via
     #   huggingface-hub
     #   transformers
@@ -206,7 +206,7 @@ typing-extensions==4.12.2
     #   pydantic-core
     #   restack-ai
     #   temporalio
-urllib3==2.3.0
+urllib3==2.6.3
     # via requests
 watchfiles==0.24.0
     # via livekit-agents
