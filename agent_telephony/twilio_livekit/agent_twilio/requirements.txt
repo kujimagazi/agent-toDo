@@ -2,7 +2,7 @@
 #    uv pip compile pyproject.toml -o requirements.txt
 aiohappyeyeballs==2.5.0
     # via aiohttp
-aiohttp==3.11.13
+aiohttp==3.13.4
     # via
     #   livekit-api
     #   restack-ai
@@ -31,7 +31,7 @@ frozenlist==1.5.0
     # via
     #   aiohttp
     #   aiosignal
-h11==0.14.0
+h11==0.16.0
     # via httpcore
 httpcore==1.0.7
     # via httpx
@@ -60,7 +60,7 @@ propcache==0.3.0
     # via
     #   aiohttp
     #   yarl
-protobuf==6.30.0
+protobuf==6.33.5
     # via
     #   livekit-api
     #   livekit-protocol
